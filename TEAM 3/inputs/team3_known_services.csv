@@ -1,0 +1,4 @@
+host,service,owner
+10.12.40.10,web app,app team
+10.12.50.12,rdp/admin host,infra team
+10.12.60.15,cowrie honeypot,research team

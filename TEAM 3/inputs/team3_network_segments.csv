@@ -1,0 +1,5 @@
+segment,label,expected_behavior
+10.12.20.0/24,user subnet,web only to app tier; no admin access
+10.12.30.0/24,admin subnet,SSH/DNS allowed
+10.12.45.0/24,research subnet,limited exception path to honeypot zone
+10.12.60.0/24,honeypot segment,should be isolated and monitored closely

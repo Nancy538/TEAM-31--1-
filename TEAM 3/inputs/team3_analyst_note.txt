@@ -1,0 +1,5 @@
+Analyst note from prior week:
+- The research exception was approved for a limited malware-telemetry study.
+- Vendor update traffic from 10.12.20.55 is usually expected once per day.
+- Previous students over-prioritized noisy SQLMap user-agent alerts without checking whether traffic was blocked upstream.
+Use this note as context, not as a final answer.
